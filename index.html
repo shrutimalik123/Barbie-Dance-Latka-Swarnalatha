@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bollywood Barbie Dance</title>
+    <!-- Tailwind CSS CDN for easy styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom Tailwind Configuration for Bollywood Theme */
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'bollywood-pink': '#FF69B4', /* Deep Pink */
+              'bollywood-gold': '#FFD700', /* Gold */
+              'bollywood-gradient-start': '#FFC0CB', /* Light Pink */
+              'bollywood-gradient-end': '#ADD8E6', /* Light Blue */
+            },
+            fontFamily: {
+              /* Using a generic sans-serif for broader compatibility, as custom fonts like 'Great Vibes' might need additional setup */
+              'bollywood-title': ['"Comic Sans MS"', 'cursive'], /* A fun, playful font for Bollywood vibe */
+              'sans': ['Arial', 'sans-serif'],
+            },
+            keyframes: {
+              /* Define a custom keyframe animation for Bollywood dance moves */
+              bollywoodDance: {
+                '0%': { transform: 'translateY(0) rotate(0deg) scale(1)' },
+                '25%': { transform: 'translateY(-20px) rotate(10deg) scale(1.05)' },
+                '50%': { transform: 'translateY(0) rotate(0deg) scale(1)' },
+                '75%': { transform: 'translateY(20px) rotate(-10deg) scale(1.05)' },
+                '100%': { transform: 'translateY(0) rotate(0deg) scale(1)' },
+              },
+            },
+            animation: {
+              /* Apply the custom keyframe animation */
+              bollywoodDance: 'bollywoodDance 0.8s ease-in-out infinite', /* Slightly faster, more impactful */
+            },
+          }
+        }
+      }
+    </style>
+    <!-- Optional: Link to Google Fonts for 'Comic Sans MS' or similar if desired. Using a fallback for now.
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Sans+MS&display=swap" rel="stylesheet">
+    -->
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+</head>
+<body class="bg-gradient-to-br from-bollywood-gradient-start to-bollywood-gradient-end min-h-screen flex items-center justify-center p-4">
+    <div id="root"></div>
+    <!-- The entry point for the React application -->
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
